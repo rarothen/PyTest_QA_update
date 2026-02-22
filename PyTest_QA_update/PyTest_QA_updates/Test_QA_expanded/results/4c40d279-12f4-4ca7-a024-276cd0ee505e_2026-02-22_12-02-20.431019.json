@@ -1,0 +1,66 @@
+[
+    {
+        "ammeter_type": "CircutorAmmeter",
+        "uuid": "4c40d279-12f4-4ca7-a024-276cd0ee505e",
+        "timestamp": "2026-02-22T12:02:20.431019",
+        "sampling_config": {
+            "measurements_count": 20,
+            "total_duration_seconds": 3
+        },
+        "results": {
+            "mean": 0.032008228215414214,
+            "median": 0.030588439964683363,
+            "std": 0.012180818912522321,
+            "min": 0.009882009785615977,
+            "max": 0.0602106023871563
+        }
+    },
+    {
+        "ammeter_type": "GreenleeAmmeter",
+        "uuid": "4c40d279-12f4-4ca7-a024-276cd0ee505e",
+        "timestamp": "2026-02-22T12:02:20.431461",
+        "sampling_config": {
+            "measurements_count": 20,
+            "total_duration_seconds": 3
+        },
+        "results": {
+            "mean": 0.21050871400568028,
+            "median": 0.10777708437094716,
+            "std": 0.22689867198131625,
+            "min": 0.024266537963078937,
+            "max": 0.7852998646555495
+        }
+    },
+    {
+        "ammeter_type": "EntesAmmeter",
+        "uuid": "4c40d279-12f4-4ca7-a024-276cd0ee505e",
+        "timestamp": "2026-02-22T12:02:20.431664",
+        "sampling_config": {
+            "measurements_count": 20,
+            "total_duration_seconds": 3
+        },
+        "results": {
+            "mean": 63.71370056330145,
+            "median": 47.76009501790208,
+            "std": 47.12606620590066,
+            "min": 14.296919529511174,
+            "max": 159.35361153605248
+        }
+    },
+    {
+        "ammeter_type": "CircutorAmmeter",
+        "uuid": "4c40d279-12f4-4ca7-a024-276cd0ee505e",
+        "timestamp": "2026-02-22T12:02:20.432005",
+        "sampling_config": {
+            "measurements_count": 20,
+            "total_duration_seconds": 3
+        },
+        "results": {
+            "mean": 0.026088060356544325,
+            "median": 0.02166029823942749,
+            "std": 0.018111521929474697,
+            "min": 0.005630137533444371,
+            "max": 0.05998376569650339
+        }
+    }
+]
